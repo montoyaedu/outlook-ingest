@@ -1,0 +1,71 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+.eggs/
+*.egg-info/
+*.egg
+build/
+dist/
+pip-wheel-metadata/
+
+# --- Testing / coverage ---
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.tox/
+.nox/
+
+# --- Editors / OS ---
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.log
+
+# --- Secrets / env ---
+.env
+.env.local
+.env.*.local
+!.env.example
+local.settings.json
+
+# --- Azure Functions ---
+bin/__pycache__/
+.python_packages/
+.azure/
+.funcignore.local
+
+# --- Terraform / Bicep state ---
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+
+# --- BEADS runtime ---
+.beads/beads.db
+.beads/daemon.lock
+.beads/daemon.pid
+.beads/daemon.log
+.beads/temp/
+
+# --- BEADS execution state ---
+.beads/context/
+.beads/plans/
+
+# --- Node (only used for metaswarm helper scripts) ---
+node_modules/
+
+# Beads / Dolt files (added by bd init)
+.dolt/
+*.db
+.beads-credential-key

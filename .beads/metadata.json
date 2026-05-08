@@ -1,0 +1,7 @@
+{
+  "database": "dolt",
+  "backend": "dolt",
+  "dolt_mode": "embedded",
+  "dolt_database": "outlook_ingest",
+  "project_id": "4d2ccbf5-9d35-4c68-ad11-36d8397a8080"
+}
