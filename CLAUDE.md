@@ -1,3 +1,31 @@
+## Project constraints (LOAD-BEARING — read before any change)
+
+`outlook-ingest` is a **multi-tenant tool** intended to be deployed in many
+Microsoft 365 tenants. Anything tenant-specific must stay out of version
+control. Concretely:
+
+- **Never commit** real Entra tenant/client IDs, client secrets, mailbox UPNs,
+  Storage/Service Bus connection strings, SAS tokens, or customer-specific org
+  names.
+- **Always use placeholders** in committed files: `00000000-0000-0000-0000-000000000000`,
+  `user@example.onmicrosoft.com`, `your-org`.
+- **Microsoft public constants are fine** (Graph app id `00000003-...c000-...`,
+  Azure built-in role definition GUIDs, Graph app-role GUIDs) — they are the
+  same in every tenant.
+- Real values live in `.env`, `functions/local.settings.json`, Azure Function
+  App settings (production), or GitHub Actions encrypted secrets — all of
+  which are gitignored or out-of-repo.
+
+See `SECURITY.md` for the full policy. Before staging changes, scan the diff
+for any GUID, email, or connection string that does not look generic.
+
+---
+
+## Original task brief
+
+Below is the brief that bootstrapped this project. It is kept here for
+historical context — the live design lives under `docs/`.
+
 execute `/metaswarm:setup`
 initialite beads
 ensure beads works
