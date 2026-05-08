@@ -1,0 +1,31 @@
+{
+  "metaswarm_version": "0.11.0",
+  "distribution": "plugin",
+  "installed_at": "2026-05-08T00:00:00Z",
+  "updated_at": "2026-05-08T00:00:00Z",
+  "detection": {
+    "language": "Python",
+    "framework": "Azure Functions",
+    "test_runner": "pytest",
+    "linter": "ruff",
+    "formatter": "ruff format",
+    "package_manager": null,
+    "type_checker": "mypy",
+    "ci": "GitHub Actions",
+    "git_hooks": "pre-commit"
+  },
+  "choices": {
+    "coverage_threshold": 100,
+    "external_tools": false,
+    "visual_review": false,
+    "ci_pipeline": true,
+    "git_hooks": true
+  },
+  "commands": {
+    "test": "pytest",
+    "coverage": "pytest --cov --cov-fail-under=100",
+    "lint": "ruff check .",
+    "typecheck": "mypy src",
+    "format_check": "ruff format --check ."
+  }
+}
