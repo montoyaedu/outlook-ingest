@@ -1,0 +1,33 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "python",
+    "FUNCTIONS_EXTENSION_VERSION": "~4",
+    "PYTHON_ENABLE_WORKER_EXTENSIONS": "1",
+
+    "GRAPH_TENANT_ID": "00000000-0000-0000-0000-000000000000",
+    "GRAPH_CLIENT_ID": "00000000-0000-0000-0000-000000000000",
+    "GRAPH_CLIENT_SECRET": "",
+    "GRAPH_MAILBOX_USER_ID": "user@example.onmicrosoft.com",
+    "GRAPH_MAILBOX_FOLDER": "Inbox",
+    "GRAPH_PAGE_SIZE": "25",
+
+    "AZURE_STORAGE_ACCOUNT": "outlookingeststg",
+    "AZURE_STORAGE_CONTAINER_RAW": "raw-emails",
+    "AZURE_STORAGE_CONTAINER_ATTACHMENTS": "attachments",
+    "AZURE_STORAGE_CONNECTION_STRING": "",
+
+    "SERVICEBUS_NAMESPACE": "outlook-ingest-bus",
+    "SERVICEBUS_QUEUE": "outlook.email.ingested",
+    "SERVICEBUS_CONNECTION_STRING": "",
+
+    "IDEMPOTENCY_TABLE_NAME": "ingestidempotency",
+
+    "LOG_LEVEL": "INFO",
+    "EVENT_VERSION": "1",
+    "EVENT_TYPE": "outlook.email.ingested",
+    "SERVICE_NAME": "outlook-ingest",
+    "POLL_SCHEDULE": "0 */5 * * * *"
+  }
+}

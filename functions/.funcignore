@@ -1,0 +1,13 @@
+.git*
+.venv
+__azurite_db_*__.json
+__blobstorage__
+__queuestorage__
+local.settings.json
+test
+.vscode
+.python_packages
+__pycache__
+.pytest_cache
+.ruff_cache
+.mypy_cache
