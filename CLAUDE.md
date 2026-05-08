@@ -1,3 +1,8 @@
+execute `/metaswarm:setup`
+initialite beads
+ensure beads works
+and start with the following plan
+
 Create a GitHub project for an event-driven Outlook ingestion system deployed on Azure.
 
 GOAL:
